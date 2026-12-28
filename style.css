@@ -1,0 +1,405 @@
+
+/* ========================================
+   1. GLOBAL & COLOR VARIABLES
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --espresso: #3b241c;
+    --coffee: #704f43;
+    --cream: #f2ead9;
+    --paper: #704f43;
+    --ink: #35251f;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* ========================================
+   2. HEADER & NAVIGATION
+======================================== */
+
+.header {
+    height: 76px;
+    padding: 0 7vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: var(--espresso);
+    color: var(--cream);
+}
+
+.logo {
+    display: block;
+    width: 145px;
+    height: 58px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+nav a {
+    opacity: 0.9;
+}
+
+nav a:hover {
+    opacity: 0.65;
+}
+
+
+/* ========================================
+   3. HERO SECTION
+======================================== */
+
+.hero {
+    min-height: 530px;
+    padding: 65px 8vw;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 6vw;
+
+    background: var(--espresso);
+    color: var(--cream);
+}
+
+.eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    opacity: 0.7;
+}
+
+h1 {
+    margin: 20px 0 30px;
+
+    font-size: clamp(48px, 6.5vw, 82px);
+    line-height: 0.98;
+    letter-spacing: -0.065em;
+}
+
+h1 em,
+h2 em {
+    font-family: "Playfair Display", serif;
+    font-weight: 500;
+    letter-spacing: -0.04em;
+}
+
+
+/* ========================================
+   4. BUTTON
+======================================== */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+
+    padding: 13px 19px;
+    border-radius: 30px;
+
+    background: var(--cream);
+    color: var(--espresso);
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.button span {
+    font-size: 17px;
+}
+
+
+/* ========================================
+   5. HERO IMAGE
+======================================== */
+
+.hero-image {
+    width: min(100%, 520px);
+    justify-self: end;
+}
+
+.hero-image img {
+    display: block;
+
+    width: 100%;
+    max-height: 430px;
+
+    object-fit: cover;
+    box-shadow: 0 22px 55px #160b0870;
+}
+
+
+/* ========================================
+   6. GENERAL SECTION
+======================================== */
+
+.section {
+    padding: 88px 8vw;
+}
+
+.section-title {
+    margin-bottom: 34px;
+    text-align: center;
+}
+
+h2 {
+    margin: 12px 0;
+
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1;
+    letter-spacing: -0.06em;
+}
+
+
+/* ========================================
+   7. MENU SECTION
+======================================== */
+
+.menu-image {
+    display: block;
+
+    width: min(100%, 650px);
+    height: auto;
+
+    margin: auto;
+
+    box-shadow: 0 15px 45px #3b241c18;
+}
+
+
+/* ========================================
+   8. CTION
+======================================== */
+
+.payment {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 7vw;
+
+    padding: 85px 14vw;
+
+    background: #3b241c;
+}
+
+.payment-info h2 {
+    margin: 18px 0;
+    font-size: clamp(48px, 6vw, 70px);
+    color: #ffffffbc;
+}
+
+.payment-info p {
+    color: #ffffff;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   9. QRIS CARD
+======================================== */
+
+.qr-card {
+    width: min(100%, 320px);
+    justify-self: center;
+
+    padding: 17px 18px 20px;
+
+    background: #ffffff;
+    text-align: center;
+
+    box-shadow: 0 15px 45px #3b241c18;
+}
+
+.qr-header {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.qr-header img {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+}
+
+.qr-header b {
+    margin-left: auto;
+    padding: 5px 7px;
+
+    background: #f2eeee;
+    font-size: 10px;
+}
+
+.qr-image {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 12px auto;
+}
+
+.qr-caption {
+    color: #ffffff;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+
+/* ========================================
+   10. CLOSING SECTION
+======================================== */
+
+.closing {
+    padding: 65px 20px;
+
+    background: var(--coffee);
+    color: var(--cream);
+
+    text-align: center;
+}
+
+.closing img {
+    width: 78px;
+    height: 78px;
+    object-fit: contain;
+}
+
+.closing p {
+    margin: 16px 0 0;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+
+    opacity: 0.8;
+}
+
+
+/* ========================================
+   11. FOOTER
+======================================== */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 18px 8vw;
+
+    background: var(--espresso);
+    color: #d8b9b9;
+
+    font-size: 10px;
+}
+
+
+/* ========================================
+   12. RESPONSIVE DESIGN - MOBILE
+======================================== */
+
+@media (max-width: 700px) {
+
+    /* Header */
+
+    .header {
+        height: 66px;
+        padding: 0 5vw;
+    }
+
+    .logo {
+        width: 120px;
+        height: 50px;
+    }
+
+    nav {
+        gap: 18px;
+        font-size: 11px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: auto;
+
+        grid-template-columns: 1fr;
+        gap: 38px;
+
+        padding: 58px 7vw 48px;
+    }
+
+    .hero-image {
+        width: 92%;
+        justify-self: center;
+    }
+
+
+    /* General Section */
+
+    .section {
+        padding: 65px 6vw;
+    }
+
+
+    /* Payment */
+
+    .payment {
+        grid-template-columns: 1fr;
+        gap: 32px;
+
+        padding: 65px 8vw;
+    }
+
+    .payment-info {
+        text-align: center;
+    }
+
+    .qr-card {
+        max-width: 300px;
+    }
+
+
+    /* Footer */
+
+    footer {
+        padding: 17px 6vw;
+    }
+}
